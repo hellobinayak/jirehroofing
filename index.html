@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NYC General Contractor | Bathroom, Kitchen &amp; Home Remodeling | Rose-Starr</title>
-  <meta name="description" content="Rose-Starr Construction — NYC's licensed remodeling experts. Bathrooms, kitchens, home additions, windows &amp; more. 15 years. LIC. #209341-DCA. Free estimate." />
+  <title>Residential Roofing | JIREH ROOFING — Dallas / Ft. Worth</title>
+  <meta name="description" content="JIREH ROOFING specializes in durable, reliable residential roofing solutions in Dallas/Ft. Worth. Asphalt shingle, clay tile, metal, slate, solar &amp; wood roofing. Free roof inspections. Call (817) 779-1658." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,7 @@
     body { font-family: 'Inter', 'Poppins', ui-sans-serif, system-ui, sans-serif; }
     ::selection { background: #b45309; color: #fff; }
 
-    /* ---- Scroll reveal (replaces motion/react whileInView) ---- */
+    /* ---- Scroll reveal ---- */
     [data-reveal] {
       opacity: 0;
       transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1);
@@ -84,7 +84,7 @@
       animation-name: particle-rise; animation-timing-function: linear; animation-iteration-count: infinite;
     }
 
-    /* ---- Grid shimmer on service cards ---- */
+    /* ---- Grid shimmer on cards ---- */
     @keyframes shimmer-sweep {
       0%   { transform: translate(-100%, -100%) skewX(12deg); }
       80%, 100% { transform: translate(200%, 200%) skewX(12deg); }
@@ -95,7 +95,7 @@
     @keyframes caret-blink { 0%,100% { opacity: 0; } 50% { opacity: 1; } }
     .caret { display:inline-block; width:1px; height:10px; background:#b45309; margin-left:4px; margin-bottom:-1px; animation: caret-blink .8s infinite; }
 
-    /* ---- Proximity glow (buttons + badge) ---- */
+    /* ---- Proximity glow ---- */
     .proximity { position: relative; overflow: hidden; }
     .proximity > .glow {
       position: absolute; inset: 0; z-index: 0; pointer-events: none;
@@ -123,22 +123,22 @@
 <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
 <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-500 bg-transparent py-8">
   <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-    <a href="/" class="flex items-center gap-2">
-      <div class="w-10 h-10 bg-[#111827] flex items-center justify-center rounded-sm">
-        <span class="text-white font-black text-xl">R</span>
-      </div>
-      <span class="font-bold tracking-tight text-[#111827] hidden sm:block uppercase">ROSE-STARR <span class="text-slate-400 font-normal">ENHANCEMENT</span></span>
+    <a href="https://www.jirehroof.com/" class="flex items-center gap-3">
+      <img src="https://www.jirehroof.com/wp-content/uploads/2024/05/logo-2024-512.jpg"
+           alt="JIREH ROOFING Logo"
+           class="w-10 h-10 object-cover rounded-sm border border-[#e5e7eb] shadow-sm"
+           referrerpolicy="no-referrer" />
+      <span class="font-bold tracking-tight text-[#111827] hidden sm:block uppercase">JIREH <span class="text-slate-400 font-normal">ROOFING</span></span>
     </a>
 
     <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
-      <a href="/bathroom-remodeling-nyc/" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Bathroom</a>
-      <a href="/kitchen-remodeling-nyc/" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Kitchen</a>
-      <a href="/home-additions-nyc/" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Additions</a>
-      <a href="#process" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Process</a>
+      <a href="#services" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Services</a>
+      <a href="#roof-types" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Roof Types</a>
       <a href="#projects" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Projects</a>
-      <a href="/about/" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">About</a>
-      <a href="/blog/" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Blog</a>
-      <a href="/contact/" class="bg-[#b45309] text-white px-5 py-2 rounded-sm text-[10px] font-bold uppercase tracking-widest hover:bg-[#d97706] transition-colors shadow-sm">Get Quote</a>
+      <a href="#areas" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Service Areas</a>
+      <a href="https://www.jirehroof.com/commercial/" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Commercial</a>
+      <a href="#contact" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Contact</a>
+      <a href="#quote-form" class="bg-[#b45309] text-white px-5 py-2 rounded-sm text-[10px] font-bold uppercase tracking-widest hover:bg-[#d97706] transition-colors shadow-sm">Free Inspection</a>
     </div>
 
     <button id="menu-toggle" class="md:hidden text-[#111827]" aria-label="Toggle menu" aria-expanded="false">
@@ -149,14 +149,13 @@
 
   <div id="mobile-menu" class="md:hidden bg-white/95 backdrop-blur-[20px] border-b border-[#e5e7eb] overflow-hidden transition-all duration-300" style="height:0;opacity:0;">
     <div class="px-6 py-8 flex flex-col gap-6 text-xl">
-      <a href="/bathroom-remodeling-nyc/" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Bathroom</a>
-      <a href="/kitchen-remodeling-nyc/" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Kitchen</a>
-      <a href="/home-additions-nyc/" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Additions</a>
-      <a href="#process" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Process</a>
+      <a href="#services" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Services</a>
+      <a href="#roof-types" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Roof Types</a>
       <a href="#projects" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Projects</a>
-      <a href="/about/" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">About</a>
-      <a href="/blog/" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Blog</a>
-      <a href="/contact/" class="mobile-link text-center bg-[#b45309] text-white px-6 py-3 rounded-sm text-xs font-bold uppercase tracking-widest mt-4">Get Quote</a>
+      <a href="#areas" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Service Areas</a>
+      <a href="https://www.jirehroof.com/commercial/" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Commercial</a>
+      <a href="#contact" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Contact</a>
+      <a href="#quote-form" class="mobile-link text-center bg-[#b45309] text-white px-6 py-3 rounded-sm text-xs font-bold uppercase tracking-widest mt-4">Free Inspection</a>
     </div>
   </div>
 </nav>
@@ -167,10 +166,10 @@
 <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#fafafa] pt-32 pb-20">
   <div class="absolute inset-0 z-0">
     <img id="hero-img"
-         src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1600"
+         src="https://www.jirehroof.com/wp-content/uploads/2024/06/new-roof-completed.jpg"
          class="w-full h-full object-cover opacity-85"
-         alt="Luxury Interior Architecture" referrerpolicy="no-referrer" />
-    <div class="absolute inset-0 bg-white/70 z-10"></div>
+         alt="Jireh Residential Roofing Completed Project" referrerpolicy="no-referrer" />
+    <div class="absolute inset-0 bg-white/75 z-10"></div>
     <div class="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-white to-transparent z-10"></div>
     <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-white to-transparent z-10"></div>
   </div>
@@ -213,18 +212,18 @@
         </div>
 
         <h1 class="text-5xl md:text-7xl xl:text-8xl font-black text-[#111827] leading-tight mb-8 tracking-tighter">
-          <span class="anim-hero-1 block">NYC'S TRUSTED</span>
-          <span class="anim-hero-2 text-transparent bg-clip-text bg-gradient-to-b from-[#111827] via-[#111827] to-[#111827]/75 uppercase block">Remodeling.</span>
+          <span class="anim-hero-1 block uppercase">JIREH RESIDENTIAL</span>
+          <span class="anim-hero-2 text-transparent bg-clip-text bg-gradient-to-b from-[#111827] via-[#111827] to-[#111827]/75 uppercase block">Roofing.</span>
         </h1>
 
         <p class="anim-fade-4 text-lg md:text-xl text-[#6b7280] max-w-xl mb-12 font-medium leading-relaxed">
-          Licensed, Designed Right, Priced Fair. From bathroom makeovers to full floor expansions, we've transformed NYC homes for 15 years.
+          Quality Roofing Services in Dallas/Ft. Worth. JIREH ROOFING specializes in durable, reliable residential roofing solutions tailored to your home's needs — built to stand the test of time.
         </p>
 
         <div class="anim-fade-6 flex flex-wrap items-center gap-4">
-          <a href="/contact/" class="proximity group px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309] text-white" style="--glow-color: rgba(219,119,6,.35);">
+          <a href="tel:+18177791658" class="proximity group px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309] text-white" style="--glow-color: rgba(219,119,6,.35);">
             <span class="relative z-10 flex items-center gap-2">
-              Get Started
+              Call (817) 779-1658
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
             <span class="glow"></span>
@@ -237,19 +236,19 @@
         </div>
       </div>
 
-      <!-- Right: estimate form -->
-      <div class="anim-form relative p-px rounded-[20px] overflow-hidden group shadow-[0_20px_50px_rgba(0,0,0,0.06)]">
+      <!-- Right: free quote & inspection form -->
+      <div id="quote-form" class="anim-form relative p-px rounded-[20px] overflow-hidden group shadow-[0_20px_50px_rgba(0,0,0,0.06)]">
         <div class="absolute inset-0 bg-gradient-to-br from-[#b45309]/30 via-transparent to-[#b45309]/10"></div>
 
         <div class="relative bg-white/95 backdrop-blur-md border border-[#b45309]/10 rounded-[19px] p-8 overflow-hidden">
           <div class="relative z-10 space-y-6">
             <div class="space-y-1">
-              <h3 class="text-xl font-bold uppercase tracking-tighter text-[#111827]">Fast Estimate Request</h3>
-              <p class="text-[10px] uppercase tracking-widest text-[#6b7280]">Response within 24 hours</p>
+              <h3 class="text-xl font-bold uppercase tracking-tighter text-[#111827]">Free Roof Inspection &amp; Quote</h3>
+              <p class="text-[10px] uppercase tracking-widest text-[#6b7280]">Dallas / Ft. Worth • Fast, Honest Appraisal</p>
             </div>
 
             <form id="lead-form" class="space-y-4" novalidate>
-              <div id="form-success" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 p-3 rounded-sm text-[10px] text-center font-bold tracking-wider uppercase">✓ Estimate Request Sent!</div>
+              <div id="form-success" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 p-3 rounded-sm text-[10px] text-center font-bold tracking-wider uppercase"></div>
               <div id="form-error" class="hidden bg-red-50 border border-red-200 text-red-800 p-3 rounded-sm text-[10px] text-center font-bold tracking-wider uppercase"></div>
 
               <div class="space-y-1">
@@ -265,39 +264,44 @@
               </div>
 
               <div class="space-y-1">
-                <label for="f-phone" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Phone (Optional)</label>
-                <input id="f-phone" name="phone" type="tel" placeholder="+1 (347) 000-0000"
+                <label for="f-phone" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Phone Number</label>
+                <input id="f-phone" name="phone" type="tel" placeholder="(817) 000-0000"
                        class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all" />
               </div>
 
               <div class="grid grid-cols-2 gap-4">
                 <div class="space-y-1">
-                  <label for="f-job" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Type of job</label>
+                  <label for="f-job" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Roofing Need</label>
                   <select id="f-job" name="job_type"
                           class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-slate-900 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all appearance-none cursor-pointer">
-                    <option value="Bathroom">Bathroom</option>
-                    <option value="Kitchen">Kitchen</option>
-                    <option value="Addition">Addition</option>
-                    <option value="Patios">Patios</option>
-                    <option value="Other">Other</option>
+                    <option value="Free Roof Inspection">Free Inspection</option>
+                    <option value="Asphalt Shingle">Asphalt Shingle</option>
+                    <option value="Clay Tile">Clay Tile</option>
+                    <option value="Metal Roofing">Metal Roofing</option>
+                    <option value="Slate Shingle">Slate Shingle</option>
+                    <option value="Solar Panel Roofing">Solar Panel Roofing</option>
+                    <option value="Wood Shingle">Wood Shingle</option>
+                    <option value="Preventative Maintenance">Maintenance</option>
+                    <option value="Insurance Claim">Insurance Claim</option>
                   </select>
                 </div>
                 <div class="space-y-1">
-                  <label for="f-loc" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Location</label>
+                  <label for="f-loc" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">City / Area</label>
                   <select id="f-loc" name="location"
                           class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-slate-900 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all appearance-none cursor-pointer">
-                    <option value="Manhattan">Manhattan</option>
-                    <option value="Brooklyn">Brooklyn</option>
-                    <option value="Queens">Queens</option>
-                    <option value="Bronx">Bronx</option>
-                    <option value="Long Island">Long Island</option>
+                    <option value="Mansfield, TX">Mansfield</option>
+                    <option value="Hillsboro, TX">Hillsboro</option>
+                    <option value="Dallas, TX">Dallas</option>
+                    <option value="Fort Worth, TX">Fort Worth</option>
+                    <option value="Arlington, TX">Arlington</option>
+                    <option value="DFW Metroplex">Other DFW</option>
                   </select>
                 </div>
               </div>
 
               <button id="f-submit" type="submit"
                       class="w-full py-4 bg-[#b45309] text-white font-black uppercase tracking-[0.3em] text-[10px] rounded-sm hover:bg-[#d97706] transition-all duration-300 shadow-md mt-4 disabled:opacity-50 disabled:cursor-not-allowed">
-                Request Free Estimate
+                Request Free Inspection
               </button>
             </form>
           </div>
@@ -314,21 +318,21 @@
 
     <div class="flex items-center gap-4 group">
       <div class="w-10 h-10 rounded-full bg-slate-50 border border-[#e5e7eb] text-[#b45309] flex items-center justify-center transition-colors group-hover:bg-[#b45309] group-hover:text-white group-hover:border-[#b45309]">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
       </div>
       <div>
-        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">15 Years</div>
-        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">In Business</div>
+        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">Insurance Claims</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Dedicated Specialist</div>
       </div>
     </div>
 
     <div class="flex items-center gap-4 group">
       <div class="w-10 h-10 rounded-full bg-slate-50 border border-[#e5e7eb] text-[#b45309] flex items-center justify-center transition-colors group-hover:bg-[#b45309] group-hover:text-white group-hover:border-[#b45309]">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
       </div>
       <div>
-        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">LIC. #209341-DCA</div>
-        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">NYC DCA Licensed</div>
+        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">6 Roof Systems</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">All Residential Materials</div>
       </div>
     </div>
 
@@ -337,8 +341,8 @@
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
       </div>
       <div>
-        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">5 Boroughs</div>
-        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Serving All + Long Island</div>
+        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">Dallas / Ft. Worth</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Mansfield &amp; Hillsboro, TX</div>
       </div>
     </div>
 
@@ -348,26 +352,26 @@
       </div>
       <div>
         <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">$0 Cost</div>
-        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Free Consultations</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Free Roof Inspections</div>
       </div>
     </div>
 
   </div>
 </div>
 
-<!-- ═══════════════════════════ VALUE PROPOSITION ═══════════════════════════ -->
-<section id="process" class="py-24 bg-[#fafafa] relative overflow-hidden">
+<!-- ═══════════════════════════ VALUE PROPOSITION & SERVICES ═══════════════════════════ -->
+<section id="services" class="py-24 bg-[#fafafa] relative overflow-hidden">
   <div class="max-w-7xl mx-auto px-6">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
       <div data-reveal="left" class="space-y-8">
-        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">Why NYC Homeowners Choose Us</div>
+        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">JIREH ROOFING Services</div>
         <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter leading-none uppercase">
-          DESIGNED RIGHT <br />
-          <span class="text-slate-300 tracking-widest">PRICED FAIR.</span>
+          QUALITY ROOFING <br />
+          <span class="text-slate-300 tracking-widest">BUILT TO LAST.</span>
         </h2>
         <p class="text-[#6b7280] text-lg max-w-lg leading-relaxed">
-          We handle the full scope of home improvement — so you work with one trusted team instead of juggling five different contractors.
+          From full residential installations to free inspections and preventative maintenance, our skilled crew protects your most valuable asset with precision and honest appraisals.
         </p>
 
         <ul class="space-y-4">
@@ -376,8 +380,8 @@
               <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
             </div>
             <div>
-              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Design You'll Actually Love</div>
-              <div class="text-[#6b7280] text-sm">Every project starts with your vision and ends with a magazine-quality space.</div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Professional Installation</div>
+              <div class="text-[#6b7280] text-sm">Expert installation across all residential roofing materials—built to withstand Texas weather and boost curb appeal.</div>
             </div>
           </li>
           <li data-reveal="item" style="--reveal-delay:.1s" class="flex gap-4 group">
@@ -385,8 +389,8 @@
               <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
             </div>
             <div>
-              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Pricing That's Fair, Not Padded</div>
-              <div class="text-[#6b7280] text-sm">No surprise add-ons. Transparent, competitive pricing for NYC residents.</div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Free Roof Inspection</div>
+              <div class="text-[#6b7280] text-sm">Thorough, honest appraisals across Dallas/Ft. Worth so you know the true condition of your roof with zero obligation.</div>
             </div>
           </li>
           <li data-reveal="item" style="--reveal-delay:.2s" class="flex gap-4 group">
@@ -394,8 +398,8 @@
               <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
             </div>
             <div>
-              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">15 Years of NYC Expertise</div>
-              <div class="text-[#6b7280] text-sm">We navigate building codes, board approvals, and DOB filings seamlessly.</div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Preventative Maintenance</div>
+              <div class="text-[#6b7280] text-sm">Proactive year-round roof care that catches issues early and keeps your home safe and secure.</div>
             </div>
           </li>
           <li data-reveal="item" style="--reveal-delay:.3s" class="flex gap-4 group">
@@ -403,8 +407,8 @@
               <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
             </div>
             <div>
-              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Licensed &amp; Fully Insured</div>
-              <div class="text-[#6b7280] text-sm">LIC. #209341-DCA. Your protection is non-negotiable for us.</div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Insurance Claims Assistance</div>
+              <div class="text-[#6b7280] text-sm">Dedicated insurance claims specialist to guide you smoothly through storm damage assessments and paperwork.</div>
             </div>
           </li>
         </ul>
@@ -412,13 +416,13 @@
 
       <div data-reveal="scale" class="relative">
         <div class="aspect-square rounded-2xl overflow-hidden border border-[#e5e7eb] bg-slate-100 group relative">
-          <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/70 via-transparent to-transparent z-10"></div>
-          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1200"
-               alt="Luxury Construction"
+          <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/75 via-transparent to-transparent z-10"></div>
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/roofing-workers-truck-man-550.jpg"
+               alt="JIREH ROOFING crew at work"
                class="w-full h-full object-cover transition-transform duration-[1500ms] group-hover:scale-105" referrerpolicy="no-referrer" />
           <div class="absolute bottom-8 left-8 z-20 space-y-2">
-            <div class="text-[10px] font-black uppercase tracking-[0.4em] text-white/50">Portfolio Segment</div>
-            <div class="text-xl font-bold text-white tracking-tight">Manhattan Loft Enhancement</div>
+            <div class="text-[10px] font-black uppercase tracking-[0.4em] text-white/60">Dallas / Ft. Worth</div>
+            <div class="text-xl font-bold text-white tracking-tight">JIREH ROOFING Crew at Work</div>
           </div>
         </div>
 
@@ -428,8 +432,8 @@
               <svg class="text-[#b45309] w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
             </div>
             <div>
-              <div class="text-3xl font-black text-[#111827]">40%</div>
-              <div class="text-[10px] font-bold uppercase tracking-widest text-[#6b7280] whitespace-nowrap">Value Increase</div>
+              <div class="text-3xl font-black text-[#111827]">100%</div>
+              <div class="text-[10px] font-bold uppercase tracking-widest text-[#6b7280] whitespace-nowrap">Free Inspections</div>
             </div>
           </div>
         </div>
@@ -439,19 +443,19 @@
   </div>
 </section>
 
-<!-- ═══════════════════════════ SERVICES ═══════════════════════════ -->
-<section id="services" class="py-24 bg-white relative">
+<!-- ═══════════════════════════ POPULAR ROOFING TYPES ═══════════════════════════ -->
+<section id="roof-types" class="py-24 bg-white relative">
   <div class="max-w-7xl mx-auto px-6">
     <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
       <div class="space-y-4">
-        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">Service Highlights</div>
+        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">Residential Systems</div>
         <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter uppercase leading-none">
-          Everything Your Home Needs <br />
-          <span class="text-slate-300">— Done Right the First Time</span>
+          Popular Roofing Types <br />
+          <span class="text-slate-300">— Tailored To Your Home</span>
         </h2>
       </div>
       <p class="text-[#6b7280] max-w-sm text-right md:text-left">
-        We handle the full scope of home improvement — so you work with one trusted team instead of juggling five different contractors.
+        Choose from six proven residential roofing materials—each installed with precision to protect your home and elevate curb appeal.
       </p>
     </div>
 
@@ -463,10 +467,10 @@
 <section id="projects" class="py-24 bg-[#fafafa] overflow-hidden">
   <div class="max-w-7xl mx-auto px-6 mb-16 font-sans">
     <div class="max-w-2xl">
-      <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Latest Creations</div>
-      <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter mb-4 uppercase">Architectural Milestones.</h2>
+      <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Field Gallery</div>
+      <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter mb-4 uppercase">JIREH ROOFING Projects.</h2>
       <p class="text-[#6b7280] text-sm md:text-base max-w-lg leading-relaxed">
-        A visual curation of our most complex structural transformations – engineered with intention and executed with elite style.
+        Real residential installations, inspections, and multi-family roofing projects completed by our crew across Dallas and Fort Worth.
       </p>
     </div>
   </div>
@@ -479,18 +483,18 @@
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 items-center">
       <div class="lg:col-span-1 lg:border-r border-white/10 lg:pr-8">
         <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
-        <div class="text-5xl font-black text-white mb-2 tracking-tighter">15+</div>
-        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Years Experience</div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter">6</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Roofing Materials</div>
       </div>
       <div class="lg:col-span-1 lg:border-r border-white/10 lg:pr-8">
         <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
-        <div class="text-5xl font-black text-white mb-2 tracking-tighter whitespace-nowrap">500+</div>
-        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Projects Completed</div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter whitespace-nowrap">2 Offices</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Mansfield &amp; Hillsboro</div>
       </div>
       <div class="lg:col-span-1 lg:border-r border-white/10 lg:pr-8">
         <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
-        <div class="text-5xl font-black text-white mb-2 tracking-tighter whitespace-nowrap">5 Boroughs</div>
-        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Serving All NYC</div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter whitespace-nowrap">DFW</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Serving All Metroplex</div>
       </div>
       <div class="lg:col-span-1">
         <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
@@ -501,42 +505,50 @@
           <svg class="w-4 h-4 fill-[#d97706] text-[#d97706]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
           <svg class="w-4 h-4 fill-[#d97706] text-[#d97706]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
         </div>
-        <div class="text-5xl font-black text-white mb-2 tracking-tighter">4.9★</div>
-        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Average Rating</div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter">$0</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Free Inspections</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════ PROOF / TESTIMONIALS ═══════════════════════════ -->
-<section id="reviews" class="py-24 bg-white overflow-hidden">
+<!-- ═══════════════════════════ CORE COMMITMENTS ═══════════════════════════ -->
+<section class="py-24 bg-white overflow-hidden">
   <div class="max-w-7xl mx-auto px-6">
     <div class="text-center mb-16">
-      <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Real Projects. Real Homeowners. Real Results.</div>
-      <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter uppercase leading-none">Social Verification.</h2>
+      <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Homeowner Protection</div>
+      <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter uppercase leading-none">Built Around Peace of Mind.</h2>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
       <div data-reveal="scale" class="p-12 bg-[#fafafa] border border-[#e5e7eb] rounded-[20px] relative group hover:border-[#b45309] hover:bg-white hover:shadow-xl transition-all duration-500">
-        <p class="text-xl text-[#6b7280] font-medium mb-8 italic leading-relaxed">"Rose-Starr completely transformed our bathroom in Queens. The design was exactly what we wanted and the price was the most competitive of the 4 quotes we got. They were clean, on time, and professional the whole way through."</p>
+        <div class="text-[10px] font-black uppercase tracking-[0.3em] text-[#b45309] mb-4">01 / Inspection &amp; Claims</div>
+        <h3 class="text-2xl font-black text-[#111827] uppercase tracking-tight mb-4">Honest Appraisals &amp; Insurance Support</h3>
+        <p class="text-base text-[#6b7280] font-medium mb-8 leading-relaxed">
+          We offer free roof inspections across the Dallas/Ft. Worth area to give every homeowner peace of mind knowing their most valuable asset is protected. Need help after a storm? Our Insurance Claims Specialist helps guide your claim from start to finish.
+        </p>
         <div class="flex items-center gap-4">
-          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150" alt="Verified Client"
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/roofers-on-top-of-roof.jpg" alt="Jireh Roof Inspection"
                class="w-12 h-12 rounded-full border border-slate-200 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" referrerpolicy="no-referrer" />
           <div>
-            <div class="text-[#111827] font-bold uppercase tracking-widest text-[10px]">Verified Client</div>
-            <div class="text-[#6b7280] text-[10px] uppercase tracking-widest">Queens, NY</div>
+            <div class="text-[#111827] font-bold uppercase tracking-widest text-[10px]">Arnoldo Escobar</div>
+            <div class="text-[#6b7280] text-[10px] uppercase tracking-widest">General Manager • JIREH ROOFING</div>
           </div>
         </div>
       </div>
 
       <div data-reveal="scale" style="--reveal-delay:.15s" class="p-12 bg-[#fafafa] border border-[#e5e7eb] rounded-[20px] relative group hover:border-[#b45309] hover:bg-white hover:shadow-xl transition-all duration-500">
-        <p class="text-xl text-[#6b7280] font-medium mb-8 italic leading-relaxed">"15 years of NYC expertise really shows. They handled the co-op board and DOB filings without us lifting a finger. Professional, precise construction."</p>
+        <div class="text-[10px] font-black uppercase tracking-[0.3em] text-[#b45309] mb-4">02 / Year-Round Care</div>
+        <h3 class="text-2xl font-black text-[#111827] uppercase tracking-tight mb-4">Financing &amp; Preventative Maintenance</h3>
+        <p class="text-base text-[#6b7280] font-medium mb-8 leading-relaxed">
+          Whether you are upgrading to architectural asphalt shingles, standing-seam metal, clay tile, or solar roofing, our team keeps your roof in tip-top condition year-round—with home improvement financing options available for qualifying homeowners.
+        </p>
         <div class="flex items-center gap-4">
-          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150" alt="Elite Homeowner"
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/jireh-pickup.jpg" alt="Jireh Service Fleet"
                class="w-12 h-12 rounded-full border border-slate-200 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" referrerpolicy="no-referrer" />
           <div>
-            <div class="text-[#111827] font-bold uppercase tracking-widest text-[10px]">Elite Homeowner</div>
-            <div class="text-[#6b7280] text-[10px] uppercase tracking-widest">Manhattan, NY</div>
+            <div class="text-[#111827] font-bold uppercase tracking-widest text-[10px]">DFW Residential Team</div>
+            <div class="text-[#6b7280] text-[10px] uppercase tracking-widest">Mansfield &amp; Hillsboro, TX</div>
           </div>
         </div>
       </div>
@@ -546,59 +558,66 @@
 </section>
 
 <!-- ═══════════════════════════ SERVICE AREAS ═══════════════════════════ -->
-<section class="py-24 bg-[#fafafa] border-t border-[#e5e7eb]">
+<section id="areas" class="py-24 bg-[#fafafa] border-t border-[#e5e7eb]">
   <div class="max-w-7xl mx-auto px-6">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center font-sans">
       <div>
         <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Coverage</div>
-        <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter mb-8 uppercase leading-none">PROUDLY SERVING NYC <br /> <span class="text-slate-300">&amp; SURROUNDING AREAS</span></h2>
-        <p class="text-[#6b7280] text-lg leading-relaxed mb-8">Whether you're in the Bronx, Brooklyn, Queens, Manhattan, Long Island City, Nassau County, or beyond—Rose-Starr brings the same quality craftsmanship to your door.</p>
+        <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter mb-8 uppercase leading-none">PROUDLY SERVING DFW <br /> <span class="text-slate-300">&amp; SURROUNDING CITIES</span></h2>
+        <p class="text-[#6b7280] text-lg leading-relaxed mb-8">With offices in Mansfield and Hillsboro, JIREH ROOFING brings dependable craftsmanship, free roof inspections, and storm restoration across the Dallas–Fort Worth metroplex.</p>
         <div id="areas-grid" class="grid grid-cols-2 gap-4"></div>
       </div>
       <div class="aspect-video bg-slate-100 rounded-3xl border border-[#e5e7eb] overflow-hidden relative group">
-        <img src="https://images.unsplash.com/photo-1496871328941-181939ec79c3?auto=format&fit=crop&q=80&w=1200"
-             class="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000" alt="NYC Skyline" referrerpolicy="no-referrer" />
-        <div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+        <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/roofer-standing-on-roof.jpg"
+             class="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000" alt="Roofer standing on residential roof in DFW" referrerpolicy="no-referrer" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ═══════════════════════════ MAP / HQ ═══════════════════════════ -->
-<section class="bg-white border-t border-[#e5e7eb] overflow-hidden">
+<section id="contact" class="bg-white border-t border-[#e5e7eb] overflow-hidden">
   <div class="grid grid-cols-1 lg:grid-cols-2">
     <div class="p-12 md:p-24 flex flex-col justify-center space-y-12 bg-[#111827] relative">
       <div class="space-y-4 relative z-10">
-        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">Visit Our Region</div>
+        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">Get In Touch</div>
         <h2 class="text-4xl md:text-6xl font-black text-white tracking-tighter uppercase leading-none">
-          NYC HEADQUARTERS <br />
+          TEXAS OFFICES <br />
           <span class="text-white/50">&amp; SERVICE AREA</span>
         </h2>
         <p class="text-white/70 text-lg max-w-md leading-relaxed">
-          We operate across all five boroughs. While we come to you for consultations, our roots are firmly planted in the heart of New York City.
+          We'd love to hear from you! Whether you have questions about our residential roofing systems or want to schedule your free inspection, our team is ready to help.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
         <div class="space-y-4">
-          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Headquarters</div>
-          <div class="space-y-2">
-            <div class="text-white font-bold">1341 E 98th St</div>
-            <div class="text-white/70">Brooklyn, NY 11236</div>
+          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Mansfield Office</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">419 Hollyberry Dr.</div>
+            <div class="text-white/70">Mansfield, TX 76063</div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Hillsboro Office</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">502 Corsicana Hwy.</div>
+            <div class="text-white/70">Hillsboro, TX 76645</div>
           </div>
         </div>
         <div class="space-y-4">
           <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Direct Contact</div>
-          <div class="space-y-2">
-            <div class="text-white font-bold">+1 (347) 332-3540</div>
-            <div class="text-white/70">Info@rose-starr.com</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">(817) 779-1658</div>
+            <div class="text-white/70">jirehroofing@outlook.com</div>
           </div>
         </div>
         <div class="space-y-4">
-          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Licensing</div>
-          <div class="space-y-2">
-            <div class="text-white font-bold">LIC. #209341-DCA</div>
-            <div class="text-white/70">Fully Insured &amp; Bonded</div>
+          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Management &amp; Claims</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">Arnoldo Escobar</div>
+            <div class="text-white/70">General Manager • Insurance Claims Specialist</div>
           </div>
         </div>
       </div>
@@ -608,12 +627,11 @@
 
     <div class="h-[400px] lg:h-auto min-h-[500px] relative opacity-90 hover:opacity-100 transition-opacity duration-1000">
       <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3027.6748464366!2d-73.8967!3d40.6385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25d7e5d8a8b8b%3A0x8b8b8b8b8b8b8b8b!2s1341%20E%2098th%20St%2C%20Brooklyn%2C%20NY%2011236%2C%20USA!5e0!3m2!1sen!2sus!4v1714681600000!5m2!1sen!2sus"
+        src="https://www.google.com/maps?q=419+Hollyberry+Dr,+Mansfield,+TX+76063&output=embed"
         class="absolute inset-0 w-full h-full border-0"
         allowfullscreen loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
-        sandbox="allow-scripts allow-same-origin"
-        title="Rose-Starr office location on Google Maps"></iframe>
+        title="JIREH ROOFING Mansfield TX office on Google Maps"></iframe>
     </div>
   </div>
 </section>
@@ -622,17 +640,17 @@
 <section class="py-24 bg-white relative overflow-hidden">
   <div class="max-w-7xl mx-auto px-6 text-center font-sans">
     <div data-reveal="up" class="space-y-8">
-      <div class="text-xs font-black uppercase tracking-[0.5em] text-black/30">Next Step</div>
-      <h2 class="text-5xl md:text-8xl font-black text-[#111827] tracking-tighter leading-none uppercase">READY TO <br /> <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#111827] to-[#111827]/40 uppercase">TRANSFORM LUXURY?</span></h2>
-      <p class="text-[#6b7280] text-lg max-w-xl mx-auto font-medium leading-relaxed">Get a free, no-obligation estimate from NYC's most trusted remodeling team. We respond within 24 hours — usually faster.</p>
+      <div class="text-xs font-black uppercase tracking-[0.5em] text-black/30">Free Inspection &amp; Consultation</div>
+      <h2 class="text-5xl md:text-8xl font-black text-[#111827] tracking-tighter leading-none uppercase">READY TO <br /> <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#111827] to-[#111827]/40 uppercase">TRANSFORM YOUR ROOF?</span></h2>
+      <p class="text-[#6b7280] text-lg max-w-xl mx-auto font-medium leading-relaxed">Don't wait any longer to protect your home with a high-quality roof. Contact JIREH ROOFING today to request a free quote or schedule your FREE INSPECTION and CONSULTATION.</p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
-        <a href="/contact/" class="proximity group px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309] text-white hover:bg-[#d97706]" style="--glow-color: rgba(219,119,6,.35);">
-          <span class="relative z-10 flex items-center gap-2">Request My Free Estimate</span>
+        <a href="#quote-form" class="proximity group px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309] text-white hover:bg-[#d97706]" style="--glow-color: rgba(219,119,6,.35);">
+          <span class="relative z-10 flex items-center gap-2">Schedule Free Inspection</span>
           <span class="glow"></span>
           <span class="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#d97706] to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700"></span>
         </a>
-        <a href="tel:+13473323540" class="proximity px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309]/5 text-[#b45309] border border-[#b45309]/20 hover:bg-[#b45309] hover:text-white">
-          <span class="relative z-10 flex items-center gap-2">Call +1 (347) 332-3540</span>
+        <a href="tel:+18177791658" class="proximity px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309]/5 text-[#b45309] border border-[#b45309]/20 hover:bg-[#b45309] hover:text-white">
+          <span class="relative z-10 flex items-center gap-2">Call (817) 779-1658</span>
           <span class="glow"></span>
         </a>
       </div>
@@ -649,59 +667,60 @@
   <div class="max-w-7xl mx-auto px-6">
     <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20 text-center md:text-left">
       <div class="md:col-span-1 space-y-6">
-        <a href="/" class="flex items-center justify-center md:justify-start gap-2">
-          <div class="w-8 h-8 bg-[#111827] flex items-center justify-center rounded-sm">
-            <span class="text-white font-black text-lg">R</span>
-          </div>
-          <span class="font-bold text-[#111827] uppercase tracking-widest text-xs">ROSE-STARR</span>
+        <a href="https://www.jirehroof.com/" class="flex items-center justify-center md:justify-start gap-3">
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/05/logo-2024-512.jpg"
+               alt="JIREH ROOFING"
+               class="w-8 h-8 object-cover rounded-sm border border-[#e5e7eb]"
+               referrerpolicy="no-referrer" />
+          <span class="font-bold text-[#111827] uppercase tracking-widest text-xs">JIREH ROOFING</span>
         </a>
         <p class="text-slate-500 text-xs leading-relaxed max-w-xs mx-auto md:mx-0">
-          Rose-Starr Construction Enhancement LLC. <br />
-          LIC. #209341-DCA <br />
-          Precision construction for the modern New Yorker.
+          Residential &amp; Commercial Roofing.<br />
+          Mansfield &amp; Hillsboro, TX<br />
+          Serving Dallas / Fort Worth.
         </p>
       </div>
 
       <div class="space-y-6">
-        <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Sectors</h4>
+        <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Roofing Types</h4>
         <ul class="space-y-4">
-          <li><a href="/bathroom-remodeling-nyc/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Bathroom Remodeling</a></li>
-          <li><a href="/kitchen-remodeling-nyc/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Kitchen Remodeling</a></li>
-          <li><a href="/home-additions-nyc/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Home Additions</a></li>
-          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Windows &amp; Doors</a></li>
+          <li><a href="#roof-types" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Asphalt Shingle</a></li>
+          <li><a href="#roof-types" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Clay Tile &amp; Slate</a></li>
+          <li><a href="#roof-types" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Metal Roofing</a></li>
+          <li><a href="#roof-types" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Solar &amp; Wood Shingle</a></li>
         </ul>
       </div>
 
       <div class="space-y-6">
-        <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Company</h4>
+        <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Services</h4>
         <ul class="space-y-4">
-          <li><a href="/about/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">About</a></li>
-          <li><a href="#process" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Process</a></li>
-          <li><a href="/contact/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Contact</a></li>
-          <li><a href="/blog/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Blog</a></li>
+          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Professional Installation</a></li>
+          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Free Roof Inspection</a></li>
+          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Preventative Maintenance</a></li>
+          <li><a href="https://www.jirehroof.com/commercial/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Commercial Roofing</a></li>
         </ul>
       </div>
 
       <div class="space-y-6">
         <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Connect</h4>
         <ul class="space-y-4">
-          <li><a href="tel:+13473323540" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Call: (347) 332-3540</a></li>
-          <li><a href="mailto:info@rose-starr.com" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Email: Info@rose-starr.com</a></li>
-          <li><a href="#" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Instagram</a></li>
-          <li><a href="#" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">LinkedIn</a></li>
+          <li><a href="tel:+18177791658" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Call: (817) 779-1658</a></li>
+          <li><a href="mailto:jirehroofing@outlook.com" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">jirehroofing@outlook.com</a></li>
+          <li><a href="#contact" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Mansfield, TX</a></li>
+          <li><a href="#contact" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Hillsboro, TX</a></li>
         </ul>
       </div>
     </div>
 
     <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-[#e5e7eb] gap-4">
       <div class="text-[8px] font-black uppercase tracking-[0.5em] text-slate-400">
-        © 2026 Rose-Starr Construction enhancement llc. LIC. #209341-DCA. All rights reserved.
+        © 2024 - 2026 JIREH ROOFING. All Rights Reserved.
       </div>
       <div class="flex gap-8 text-[8px] font-black uppercase tracking-[0.5em] text-slate-400">
-        <a href="/admin/" class="hover:text-[#b45309]">Admin</a>
-        <a href="#" class="hover:text-[#b45309]">Privacy</a>
-        <a href="#" class="hover:text-[#b45309]">Terms</a>
-        <a href="#" class="hover:text-[#b45309]">Legal</a>
+        <a href="https://www.jirehroof.com/" class="hover:text-[#b45309]">Home</a>
+        <a href="https://www.jirehroof.com/residential/" class="hover:text-[#b45309]">Residential</a>
+        <a href="https://www.jirehroof.com/commercial/" class="hover:text-[#b45309]">Commercial</a>
+        <a href="https://www.jirehroof.com/privacy-policy/" class="hover:text-[#b45309]">Privacy Policy</a>
       </div>
     </div>
   </div>
@@ -712,12 +731,12 @@
   'use strict';
 
   const ICONS = {
-    layout:   '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/>',
-    droplets: '<path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/>',
-    home:     '<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
-    wind:     '<path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/>',
-    hammer:   '<path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/>',
+    layers:   '<polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>',
+    shield:   '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
     zap:      '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>',
+    gem:      '<path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/>',
+    sun:      '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
+    trees:    '<path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M7 16v6"/><path d="M13 19v3"/><path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"/>',
     mappin:   '<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>'
   };
 
@@ -793,8 +812,8 @@
   }
 
   /* ─────────── Typewriter ─────────── */
-  const LOCATIONS = ['Bronx', 'Queens', 'Brooklyn', 'Atlantic City', 'Nassau County',
-                     'Long Island', 'Manhattan', 'Long Island City, Queens'];
+  const LOCATIONS = ['Dallas, TX', 'Fort Worth, TX', 'Mansfield, TX', 'Hillsboro, TX',
+                     'Arlington, TX', 'Grand Prairie, TX', 'Burleson, TX', 'DFW Metroplex'];
   const typeEl = document.getElementById('typewriter');
   let tIndex = 0, tText = '', deleting = false;
 
@@ -829,17 +848,47 @@
     });
   });
 
-  /* ─────────── Services grid ─────────── */
-  const SERVICES = [
-    { title: 'Bathroom Remodeling', description: 'Walk-in showers, full gut renovations, tile work, and custom vanity installs.', icon: 'layout',   image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&q=80&w=800' },
-    { title: 'Kitchen Remodeling',  description: 'Custom cabinets, countertop upgrades, layout redesigns, and modern finishes.',  icon: 'droplets', image: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=800' },
-    { title: 'Home Additions',      description: 'Extra bedrooms, expanded living areas, and sunrooms—permitted and built to code.', icon: 'home',  image: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&q=80&w=800' },
-    { title: 'Windows & Doors',     description: "Energy-efficient replacements that cut costs and upgrade your building's curb appeal.", icon: 'wind', image: 'https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?auto=format&fit=crop&q=80&w=800' },
-    { title: 'Patio & Deck Building', description: 'Custom outdoor spaces designed specifically for the way your family actually lives.', icon: 'hammer', image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800' },
-    { title: 'Plumbing Services',   description: 'Licensed and code-compliant rough-ins, repairs, and infrastructure mastery.',   icon: 'zap',      image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800' }
+  /* ─────────── Popular Roofing Types grid ─────────── */
+  const ROOF_TYPES = [
+    {
+      title: 'Asphalt Shingle Roofing',
+      description: 'Durable, stylish, and weather-resistant protection in a variety of architectural styles to complement your home.',
+      icon: 'layers',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2025/06/roof-asphalt-jireh.jpg'
+    },
+    {
+      title: 'Clay Tile Roofing',
+      description: 'Timeless elegance with superior protection against the elements and lasting durability for your home.',
+      icon: 'shield',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/roof-clay-tile.jpg'
+    },
+    {
+      title: 'Metal Roofing',
+      description: 'Sleek, modern curb appeal with exceptional durability, storm resistance, and long-lasting performance.',
+      icon: 'zap',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/roof-metal.jpg'
+    },
+    {
+      title: 'Slate Shingle Roofing',
+      description: 'Unparalleled longevity, superior weather resistance, and a luxurious look that elevates your property.',
+      icon: 'gem',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/roof-slate.jpg'
+    },
+    {
+      title: 'Solar Panel Roofing',
+      description: 'Harness solar power for lower energy bills, increased property value, and a sustainable future.',
+      icon: 'sun',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/r-solar-roof.jpg'
+    },
+    {
+      title: 'Wood Shingle Roofing',
+      description: 'Natural beauty, warmth, and excellent insulation that ages gracefully on your home’s exterior.',
+      icon: 'trees',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/r-wood-roof.jpg'
+    }
   ];
 
-  document.getElementById('services-grid').innerHTML = SERVICES.map(function (s, i) {
+  document.getElementById('services-grid').innerHTML = ROOF_TYPES.map(function (s, i) {
     return '' +
     '<div data-reveal="up" style="--reveal-delay:' + (i * 0.1) + 's" class="group relative aspect-[4/5] rounded-[20px] overflow-hidden border border-[#e5e7eb] bg-white hover:border-[#b45309] hover:shadow-2xl hover:-translate-y-2 cursor-pointer transition-all duration-500">' +
       '<div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">' +
@@ -847,23 +896,23 @@
         '<div class="shimmer-sweep absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-amber-500/5 to-transparent"></div>' +
       '</div>' +
       '<img src="' + s.image + '" alt="' + s.title + '" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />' +
-      '<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent z-10 opacity-70 group-hover:opacity-50 transition-opacity"></div>' +
+      '<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent z-10 opacity-75 group-hover:opacity-60 transition-opacity"></div>' +
       '<div class="absolute inset-x-0 bottom-0 p-8 z-20">' +
         '<div class="w-12 h-12 bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center rounded-xl mb-4 text-white group-hover:bg-[#b45309] transition-colors">' + svg(s.icon, 'w-6 h-6') + '</div>' +
         '<h3 class="text-2xl font-bold text-white mb-2 tracking-tight uppercase">' + s.title + '</h3>' +
-        '<p class="text-white/80 text-sm leading-relaxed translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">' + s.description + '</p>' +
+        '<p class="text-white/85 text-sm leading-relaxed translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">' + s.description + '</p>' +
       '</div>' +
     '</div>';
   }).join('');
 
   /* ─────────── Projects strip ─────────── */
   const PROJECTS = [
-    { title: 'Penthouse Expansion',  location: 'TriBeCa, NY',        image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1200' },
-    { title: "Chef's Kitchen",       location: 'Upper West Side',    image: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=1200' },
-    { title: 'Zen Bathroom',         location: 'SoHo Loft',          image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1200' },
-    { title: 'Sky Deck',             location: 'Brooklyn Heights',   image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=1200' },
-    { title: 'Structural Addition',  location: 'Queens Village',     image: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&q=80&w=1200' },
-    { title: 'Window Matrix',        location: 'Financial District', image: 'https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?auto=format&fit=crop&q=80&w=1200' }
+    { title: 'Completed Residential Roof', location: 'Mansfield, TX',      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/new-roof-completed.jpg' },
+    { title: 'Residential Crew Installation', location: 'Dallas / Ft. Worth', image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/roofing-job-1-550.jpg' },
+    { title: 'Apartment Complex Roofing',  location: 'DFW Metroplex',      image: 'https://www.jirehroof.com/wp-content/uploads/2024/05/FacebookCover-1015.jpg' },
+    { title: 'Active Roof Replacement',    location: 'Hillsboro, TX',      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/work-in-progress.jpg' },
+    { title: 'Two-Roofer Roof Inspection', location: 'Fort Worth, TX',     image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/roofers-on-top-of-roof.jpg' },
+    { title: 'Jireh Roofing Fleet',        location: 'Serving All DFW',    image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/jireh-pickup.jpg' }
   ];
 
   document.getElementById('projects-strip').innerHTML = PROJECTS.map(function (p, i) {
@@ -878,13 +927,13 @@
         '</div>' +
       '</div>' +
       '<div class="absolute top-8 left-8 z-20 pointer-events-none">' +
-        '<span class="text-xs font-black text-white/20 group-hover:text-white/40 transition-colors uppercase tracking-widest">0' + (i + 1) + '</span>' +
+        '<span class="text-xs font-black text-white/30 group-hover:text-white/60 transition-colors uppercase tracking-widest">0' + (i + 1) + '</span>' +
       '</div>' +
     '</div>';
   }).join('');
 
   /* ─────────── Service areas ─────────── */
-  const AREAS = ['Bronx', 'Brooklyn', 'Queens', 'Manhattan', 'Long Island City', 'Nassau County', 'Long Island', 'Atlantic City, NJ'];
+  const AREAS = ['Dallas, TX', 'Fort Worth, TX', 'Mansfield, TX', 'Hillsboro, TX', 'Arlington, TX', 'Grand Prairie, TX', 'Burleson, TX', 'Waxahachie, TX'];
   document.getElementById('areas-grid').innerHTML = AREAS.map(function (a) {
     return '<div class="flex items-center gap-2 text-[#111827] text-xs font-bold uppercase tracking-widest">' +
              svg('mappin', 'w-3 h-3 text-[#b45309] flex-shrink-0') + a +
@@ -907,59 +956,32 @@
     Array.prototype.forEach.call(revealTargets, function (el) { el.classList.add('is-visible'); });
   }
 
-  /* ─────────── Lead form → POST /api/leads ─────────── */
+  /* ─────────── Lead form (static confirmation + mailto fallback) ─────────── */
   const form = document.getElementById('lead-form');
   const okBox = document.getElementById('form-success');
   const errBox = document.getElementById('form-error');
-  const submitBtn = document.getElementById('f-submit');
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
 
-    const payload = {
-      name: document.getElementById('f-name').value.trim(),
-      email: document.getElementById('f-email').value.trim(),
-      phone: document.getElementById('f-phone').value.trim(),
-      job_type: document.getElementById('f-job').value,
-      location: document.getElementById('f-loc').value,
-      description: 'Estimate requested via home page hero form.'
-    };
+    const name = document.getElementById('f-name').value.trim();
+    const email = document.getElementById('f-email').value.trim();
+    const phone = document.getElementById('f-phone').value.trim();
+    const job = document.getElementById('f-job').value;
+    const loc = document.getElementById('f-loc').value;
 
     okBox.classList.add('hidden');
     errBox.classList.add('hidden');
 
-    if (!payload.name || !payload.email) {
+    if (!name || !email) {
       errBox.textContent = '⚠ Name and Email are required.';
       errBox.classList.remove('hidden');
       return;
     }
 
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Sending...';
-
-    fetch('/api/leads', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
-    })
-      .then(function (res) {
-        return res.json().catch(function () { return {}; }).then(function (data) {
-          if (!res.ok) throw new Error(data.error || 'Something went wrong');
-          return data;
-        });
-      })
-      .then(function () {
-        okBox.classList.remove('hidden');
-        form.reset();
-      })
-      .catch(function (err) {
-        errBox.textContent = '⚠ ' + (err.message || 'Connection error');
-        errBox.classList.remove('hidden');
-      })
-      .finally(function () {
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Request Free Estimate';
-      });
+    okBox.textContent = '✓ Request prepared for ' + name + ' (' + job + ' in ' + loc + '). Call (817) 779-1658 or email jirehroofing@outlook.com!';
+    okBox.classList.remove('hidden');
+    form.reset();
   });
 
 })();
