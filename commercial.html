@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commercial Roofing | JIREH ROOFING — Dallas / Ft. Worth</title>
+  <meta name="description" content="JIREH ROOFING provides complete commercial roofing solutions in Dallas/Ft. Worth. Roof inspection, repair, installation, replacement, maintenance &amp; emergency roofing. Call (817) 779-1658." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            poppins: ['Poppins', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', 'Poppins', ui-sans-serif, system-ui, sans-serif; }
+    ::selection { background: #b45309; color: #fff; }
+
+    /* ---- Scroll reveal ---- */
+    [data-reveal] {
+      opacity: 0;
+      transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1);
+      transition-delay: var(--reveal-delay, 0s);
+      will-change: opacity, transform;
+    }
+    [data-reveal="up"]    { transform: translateY(20px); }
+    [data-reveal="left"]  { transform: translateX(-50px); }
+    [data-reveal="right"] { transform: translateX(50px); }
+    [data-reveal="scale"] { transform: scale(.93); }
+    [data-reveal="item"]  { transform: translateX(-10px); }
+    [data-reveal].is-visible { opacity: 1; transform: none; }
+
+    /* ---- Hero entrance ---- */
+    @keyframes heroUp   { from { opacity:0; transform: translateY(40px); filter: blur(10px); } to { opacity:1; transform:none; filter:none; } }
+    @keyframes heroUp2  { from { opacity:0; transform: translateY(60px); filter: blur(10px); } to { opacity:1; transform:none; filter:none; } }
+    @keyframes fadeUp   { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform:none; } }
+    @keyframes slideInX { from { opacity:0; transform: translateX(50px); } to { opacity:1; transform:none; } }
+    @keyframes popIn    { from { opacity:0; transform: scale(.9); } to { opacity:1; transform:none; } }
+
+    .anim-hero-1 { animation: heroUp  1.2s cubic-bezier(.16,1,.3,1) both; }
+    .anim-hero-2 { animation: heroUp2 1.2s cubic-bezier(.16,1,.3,1) .15s both; }
+    .anim-fade-4 { animation: fadeUp  .8s ease-out .4s both; }
+    .anim-fade-6 { animation: fadeUp  .8s ease-out .6s both; }
+    .anim-form   { animation: slideInX 1s cubic-bezier(.16,1,.3,1) .5s both; }
+    .anim-badge  { animation: popIn 1s cubic-bezier(.16,1,.3,1) both; }
+
+    /* ---- Ambient gradients ---- */
+    @keyframes drift-a {
+      0%,100% { transform: scale(1)    translate(-2%, -2%); }
+      50%     { transform: scale(1.05) translate(2%, 2%); }
+    }
+    @keyframes drift-b {
+      0%,100% { transform: scale(1.05) translate(2%, 2%); }
+      50%     { transform: scale(1)    translate(-2%, -2%); }
+    }
+    .drift-a { animation: drift-a 15s ease-in-out infinite; will-change: transform; }
+    .drift-b { animation: drift-b 18s ease-in-out infinite; will-change: transform; }
+
+    @keyframes beam-pulse { 0%,100% { opacity:.15; } 50% { opacity:.3; } }
+    .beam-pulse { animation: beam-pulse 12s ease-in-out infinite; will-change: opacity; }
+
+    /* ---- Floating particles ---- */
+    @keyframes particle-rise {
+      0%   { transform: translateY(0);      opacity: 0; }
+      50%  {                                opacity: .5; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+    .particle {
+      position: absolute; width: 4px; height: 4px; border-radius: 9999px;
+      background: rgba(180,83,9,.15);
+      animation-name: particle-rise; animation-timing-function: linear; animation-iteration-count: infinite;
+    }
+
+    /* ---- Grid shimmer on cards ---- */
+    @keyframes shimmer-sweep {
+      0%   { transform: translate(-100%, -100%) skewX(12deg); }
+      80%, 100% { transform: translate(200%, 200%) skewX(12deg); }
+    }
+    .shimmer-sweep { animation: shimmer-sweep 10s linear infinite; }
+
+    /* ---- Typewriter caret ---- */
+    @keyframes caret-blink { 0%,100% { opacity: 0; } 50% { opacity: 1; } }
+    .caret { display:inline-block; width:1px; height:10px; background:#b45309; margin-left:4px; margin-bottom:-1px; animation: caret-blink .8s infinite; }
+
+    /* ---- Proximity glow ---- */
+    .proximity { position: relative; overflow: hidden; }
+    .proximity > .glow {
+      position: absolute; inset: 0; z-index: 0; pointer-events: none;
+      opacity: 0; transition: opacity .3s ease;
+      background: radial-gradient(circle 100px at var(--mx, 50%) var(--my, 50%), var(--glow-color, rgba(180,83,9,.12)), transparent);
+    }
+    .proximity:hover > .glow { opacity: 1; }
+    .proximity:not(:disabled):hover { transform: scale(1.02); }
+    .proximity:not(:disabled):active { transform: scale(.98); }
+    .proximity { transition: transform .2s ease, background-color .3s, color .3s, border-color .3s; }
+    .badge-glow > .glow {
+      background: radial-gradient(circle 60px at var(--mx, 50%) var(--my, 50%), rgba(180,83,9,.15), transparent);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      [data-reveal] { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-[#fafafa] min-h-screen text-[#111827] font-sans">
+
+<!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+<nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-500 bg-transparent py-8">
+  <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+    <a href="/" class="flex items-center gap-3">
+      <img src="https://www.jirehroof.com/wp-content/uploads/2024/05/logo-2024-512.jpg"
+           alt="JIREH ROOFING Logo"
+           class="w-10 h-10 object-cover rounded-sm border border-[#e5e7eb] shadow-sm"
+           referrerpolicy="no-referrer" />
+      <span class="font-bold tracking-tight text-[#111827] hidden sm:block uppercase">JIREH <span class="text-slate-400 font-normal">ROOFING</span></span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
+      <a href="/" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Residential</a>
+      <a href="#pillars" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Why Us</a>
+      <a href="#services" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Services</a>
+      <a href="#projects" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Projects</a>
+      <a href="#areas" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Service Areas</a>
+      <a href="#contact" class="hover:text-[#b45309] transition-colors uppercase tracking-widest text-[10px] font-bold">Contact</a>
+      <a href="#quote-form" class="bg-[#b45309] text-white px-5 py-2 rounded-sm text-[10px] font-bold uppercase tracking-widest hover:bg-[#d97706] transition-colors shadow-sm">Free Consultation</a>
+    </div>
+
+    <button id="menu-toggle" class="md:hidden text-[#111827]" aria-label="Toggle menu" aria-expanded="false">
+      <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden bg-white/95 backdrop-blur-[20px] border-b border-[#e5e7eb] overflow-hidden transition-all duration-300" style="height:0;opacity:0;">
+    <div class="px-6 py-8 flex flex-col gap-6 text-xl">
+      <a href="/" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Residential</a>
+      <a href="#pillars" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Why Us</a>
+      <a href="#services" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Services</a>
+      <a href="#projects" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Projects</a>
+      <a href="#areas" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Service Areas</a>
+      <a href="#contact" class="mobile-link text-slate-700 hover:text-[#b45309] uppercase tracking-widest text-xs font-bold">Contact</a>
+      <a href="#quote-form" class="mobile-link text-center bg-[#b45309] text-white px-6 py-3 rounded-sm text-xs font-bold uppercase tracking-widest mt-4">Free Consultation</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+<section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#fafafa] pt-32 pb-20">
+  <div class="absolute inset-0 z-0">
+    <img id="hero-img"
+         src="https://www.jirehroof.com/wp-content/uploads/2024/06/commercial-roof-metal.jpg"
+         class="w-full h-full object-cover opacity-85"
+         alt="Jireh Commercial Roofing System" referrerpolicy="no-referrer" />
+    <div class="absolute inset-0 bg-white/75 z-10"></div>
+    <div class="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-white to-transparent z-10"></div>
+    <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-white to-transparent z-10"></div>
+  </div>
+
+  <!-- Animated ambient gradient -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none z-0">
+    <div class="drift-a absolute -top-[30%] -left-[30%] w-[160%] h-[160%] opacity-20"
+         style="background: radial-gradient(circle at center, rgba(180,83,9,.15) 0%, rgba(217,119,6,.08) 40%, transparent 70%);"></div>
+    <div class="drift-b absolute -bottom-[30%] -right-[30%] w-[160%] h-[160%] opacity-20"
+         style="background: radial-gradient(circle at center, rgba(217,119,6,.12) 0%, rgba(180,83,9,.05) 40%, transparent 70%);"></div>
+  </div>
+
+  <!-- Particles -->
+  <div id="particles" class="absolute inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+  <!-- Light beam -->
+  <div class="beam-pulse absolute -top-1/2 -left-1/4 w-[150%] h-[150%] pointer-events-none"
+       style="background: radial-gradient(circle at center, rgba(180,83,9,.05) 0%, transparent 60%);"></div>
+
+  <!-- Dot grid -->
+  <div class="absolute inset-0 z-0 opacity-10"
+       style="background-image: radial-gradient(circle at 2px 2px, rgba(0,0,0,.03) 1px, transparent 0); background-size: 40px 40px;"></div>
+
+  <div id="hero-content" class="relative z-20 max-w-7xl mx-auto px-6 w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <!-- Left: content -->
+      <div class="text-left">
+        <!-- Proximity badge with typewriter -->
+        <div id="proximity-badge"
+             class="anim-badge proximity badge-glow inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#b45309]/20 bg-white/90 backdrop-blur-md text-[10px] font-bold uppercase tracking-[0.2em] text-[#111827]/75 mb-8 group cursor-default min-w-[280px] justify-center shadow-sm">
+          <span class="relative z-10 flex items-center gap-2 text-[10px] uppercase font-bold">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#b45309]/40 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-[#b45309]"></span>
+            </span>
+            COMMERCIAL ROOFING IN <span class="text-[#b45309] font-extrabold"><span id="typewriter"></span><span class="caret"></span></span>
+          </span>
+          <span class="glow"></span>
+        </div>
+
+        <h1 class="text-5xl md:text-7xl xl:text-8xl font-black text-[#111827] leading-tight mb-8 tracking-tighter">
+          <span class="anim-hero-1 block uppercase">JIREH COMMERCIAL</span>
+          <span class="anim-hero-2 text-transparent bg-clip-text bg-gradient-to-b from-[#111827] via-[#111827] to-[#111827]/75 uppercase block">Roofing.</span>
+        </h1>
+
+        <p class="anim-fade-4 text-lg md:text-xl text-[#6b7280] max-w-xl mb-12 font-medium leading-relaxed">
+          Complete Roofing Solutions in Dallas/Ft. Worth. We provide professional roofing services tailored to meet the unique needs of your commercial property—using durable materials, expert installation, and comprehensive maintenance.
+        </p>
+
+        <div class="anim-fade-6 flex flex-wrap items-center gap-4">
+          <a href="tel:+18177791658" class="proximity group px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309] text-white" style="--glow-color: rgba(219,119,6,.35);">
+            <span class="relative z-10 flex items-center gap-2">
+              Call (817) 779-1658
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+            <span class="glow"></span>
+            <span class="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#d97706] to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700"></span>
+          </a>
+          <a href="#services" class="proximity px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-transparent text-[#b45309] border border-[#b45309]">
+            <span class="relative z-10 flex items-center gap-2">Explore Services</span>
+            <span class="glow"></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: free commercial consultation form -->
+      <div id="quote-form" class="anim-form relative p-px rounded-[20px] overflow-hidden group shadow-[0_20px_50px_rgba(0,0,0,0.06)]">
+        <div class="absolute inset-0 bg-gradient-to-br from-[#b45309]/30 via-transparent to-[#b45309]/10"></div>
+
+        <div class="relative bg-white/95 backdrop-blur-md border border-[#b45309]/10 rounded-[19px] p-8 overflow-hidden">
+          <div class="relative z-10 space-y-6">
+            <div class="space-y-1">
+              <h3 class="text-xl font-bold uppercase tracking-tighter text-[#111827]">Free Commercial Consultation</h3>
+              <p class="text-[10px] uppercase tracking-widest text-[#6b7280]">Dallas / Ft. Worth • Free Inspection &amp; Quote</p>
+            </div>
+
+            <form id="lead-form" class="space-y-4" novalidate>
+              <div id="form-success" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 p-3 rounded-sm text-[10px] text-center font-bold tracking-wider uppercase"></div>
+              <div id="form-error" class="hidden bg-red-50 border border-red-200 text-red-800 p-3 rounded-sm text-[10px] text-center font-bold tracking-wider uppercase"></div>
+
+              <div class="space-y-1">
+                <label for="f-name" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Full Name / Business</label>
+                <input id="f-name" name="name" type="text" placeholder="John Doe / Acme Properties" required
+                       class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-[#111827] placeholder:text-slate-400 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all" />
+              </div>
+
+              <div class="space-y-1">
+                <label for="f-email" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Email Address</label>
+                <input id="f-email" name="email" type="email" placeholder="contact@company.com" required
+                       class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all" />
+              </div>
+
+              <div class="space-y-1">
+                <label for="f-phone" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Phone Number</label>
+                <input id="f-phone" name="phone" type="tel" placeholder="(817) 000-0000"
+                       class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all" />
+              </div>
+
+              <div class="grid grid-cols-2 gap-4">
+                <div class="space-y-1">
+                  <label for="f-job" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">Commercial Service</label>
+                  <select id="f-job" name="job_type"
+                          class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-slate-900 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all appearance-none cursor-pointer">
+                    <option value="Roof Inspection">Roof Inspection</option>
+                    <option value="Roof Repair">Roof Repair</option>
+                    <option value="Roof Installation">Roof Installation</option>
+                    <option value="Roof Replacement">Roof Replacement</option>
+                    <option value="Roof Maintenance">Roof Maintenance</option>
+                    <option value="Emergency Roofing">Emergency Roofing</option>
+                    <option value="Insurance Claim">Insurance Claim</option>
+                  </select>
+                </div>
+                <div class="space-y-1">
+                  <label for="f-loc" class="text-[9px] font-black uppercase tracking-[0.2em] text-[#6b7280] ml-1">City / Area</label>
+                  <select id="f-loc" name="location"
+                          class="w-full bg-white border border-[#d1d5db] rounded-sm px-4 py-3 text-sm text-slate-900 focus:border-[#b45309] focus:ring-4 focus:ring-[#b45309]/10 outline-none transition-all appearance-none cursor-pointer">
+                    <option value="Mansfield, TX">Mansfield</option>
+                    <option value="Hillsboro, TX">Hillsboro</option>
+                    <option value="Dallas, TX">Dallas</option>
+                    <option value="Fort Worth, TX">Fort Worth</option>
+                    <option value="Arlington, TX">Arlington</option>
+                    <option value="DFW Metroplex">Other DFW</option>
+                  </select>
+                </div>
+              </div>
+
+              <button id="f-submit" type="submit"
+                      class="w-full py-4 bg-[#b45309] text-white font-black uppercase tracking-[0.3em] text-[10px] rounded-sm hover:bg-[#d97706] transition-all duration-300 shadow-md mt-4 disabled:opacity-50 disabled:cursor-not-allowed">
+                Request Free Consultation
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ TRUST BAR ═══════════════════════════ -->
+<div class="relative z-20 bg-white border-y border-[#e5e7eb] py-8">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+
+    <div class="flex items-center gap-4 group">
+      <div class="w-10 h-10 rounded-full bg-slate-50 border border-[#e5e7eb] text-[#b45309] flex items-center justify-center transition-colors group-hover:bg-[#b45309] group-hover:text-white group-hover:border-[#b45309]">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+      </div>
+      <div>
+        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">Durable Materials</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Commercial Grade</div>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-4 group">
+      <div class="w-10 h-10 rounded-full bg-slate-50 border border-[#e5e7eb] text-[#b45309] flex items-center justify-center transition-colors group-hover:bg-[#b45309] group-hover:text-white group-hover:border-[#b45309]">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+      </div>
+      <div>
+        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">Emergency Roofing</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Rapid Response</div>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-4 group">
+      <div class="w-10 h-10 rounded-full bg-slate-50 border border-[#e5e7eb] text-[#b45309] flex items-center justify-center transition-colors group-hover:bg-[#b45309] group-hover:text-white group-hover:border-[#b45309]">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div>
+        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">Dallas / Ft. Worth</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Mansfield &amp; Hillsboro, TX</div>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-4 group">
+      <div class="w-10 h-10 rounded-full bg-slate-50 border border-[#e5e7eb] text-[#b45309] flex items-center justify-center transition-colors group-hover:bg-[#b45309] group-hover:text-white group-hover:border-[#b45309]">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+      </div>
+      <div>
+        <div class="text-[#111827] font-bold text-xs uppercase tracking-widest">$0 Cost</div>
+        <div class="text-[#6b7280] text-[10px] uppercase tracking-tighter whitespace-nowrap">Free Consultations</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════ VALUE PROPOSITION ═══════════════════════════ -->
+<section id="pillars" class="py-24 bg-[#fafafa] relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <div data-reveal="left" class="space-y-8">
+        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">JIREH Commercial Roofing</div>
+        <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter leading-none uppercase">
+          COMPLETE SOLUTIONS <br />
+          <span class="text-slate-300 tracking-widest">FOR YOUR BUSINESS.</span>
+        </h2>
+        <p class="text-[#6b7280] text-lg max-w-lg leading-relaxed">
+          We provide professional roofing services tailored to meet the unique needs of your commercial property—protecting your building, inventory, and operations in every season.
+        </p>
+
+        <ul class="space-y-4">
+          <li data-reveal="item" class="flex gap-4 group">
+            <div class="mt-1 w-5 h-5 flex-shrink-0 bg-amber-50 border border-[#b45309]/30 flex items-center justify-center rounded-sm transition-colors group-hover:bg-[#b45309] group-hover:border-[#b45309]">
+              <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Durable Materials</div>
+              <div class="text-[#6b7280] text-sm">Commercial-grade metal, flat-roof membranes, and protective coatings engineered for Texas weather.</div>
+            </div>
+          </li>
+          <li data-reveal="item" style="--reveal-delay:.1s" class="flex gap-4 group">
+            <div class="mt-1 w-5 h-5 flex-shrink-0 bg-amber-50 border border-[#b45309]/30 flex items-center justify-center rounded-sm transition-colors group-hover:bg-[#b45309] group-hover:border-[#b45309]">
+              <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Expert Installation</div>
+              <div class="text-[#6b7280] text-sm">Professional installation services ensuring long-lasting and reliable roofing systems.</div>
+            </div>
+          </li>
+          <li data-reveal="item" style="--reveal-delay:.2s" class="flex gap-4 group">
+            <div class="mt-1 w-5 h-5 flex-shrink-0 bg-amber-50 border border-[#b45309]/30 flex items-center justify-center rounded-sm transition-colors group-hover:bg-[#b45309] group-hover:border-[#b45309]">
+              <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Comprehensive Maintenance</div>
+              <div class="text-[#6b7280] text-sm">Scheduled inspections and preventative care that extend roof life and prevent costly downtime.</div>
+            </div>
+          </li>
+          <li data-reveal="item" style="--reveal-delay:.3s" class="flex gap-4 group">
+            <div class="mt-1 w-5 h-5 flex-shrink-0 bg-amber-50 border border-[#b45309]/30 flex items-center justify-center rounded-sm transition-colors group-hover:bg-[#b45309] group-hover:border-[#b45309]">
+              <svg class="w-3 h-3 text-[#b45309] group-hover:text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <div class="font-bold text-[#111827] text-sm uppercase tracking-wider">Insurance Claims Specialist</div>
+              <div class="text-[#6b7280] text-sm">Experienced storm-damage documentation and claims support for commercial property owners.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div data-reveal="scale" class="relative">
+        <div class="aspect-square rounded-2xl overflow-hidden border border-[#e5e7eb] bg-slate-100 group relative">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#111827]/75 via-transparent to-transparent z-10"></div>
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/roofer-top-of-roof-550.jpg"
+               alt="Installing Emergency Roofing In Cold Climate"
+               class="w-full h-full object-cover transition-transform duration-[1500ms] group-hover:scale-105" referrerpolicy="no-referrer" />
+          <div class="absolute bottom-8 left-8 z-20 space-y-2">
+            <div class="text-[10px] font-black uppercase tracking-[0.4em] text-white/60">Dallas / Ft. Worth</div>
+            <div class="text-xl font-bold text-white tracking-tight">Installing Emergency Roofing In Cold Climate</div>
+          </div>
+        </div>
+
+        <div data-reveal="up" style="--reveal-delay:.5s" class="absolute -bottom-8 -right-8 p-8 bg-white border border-[#e5e7eb] rounded-2xl shadow-xl z-30 hidden sm:block">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-amber-50 flex items-center justify-center rounded-sm border border-[#b45309]/10">
+              <svg class="text-[#b45309] w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+            </div>
+            <div>
+              <div class="text-3xl font-black text-[#111827]">100%</div>
+              <div class="text-[10px] font-bold uppercase tracking-widest text-[#6b7280] whitespace-nowrap">Free Consultations</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ OUR SERVICES ═══════════════════════════ -->
+<section id="services" class="py-24 bg-white relative">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+      <div class="space-y-4">
+        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">Commercial Capabilities</div>
+        <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter uppercase leading-none">
+          Our Services <br />
+          <span class="text-slate-300">— Protecting Your Business</span>
+        </h2>
+      </div>
+      <p class="text-[#6b7280] max-w-sm text-right md:text-left">
+        From proactive roof inspections and preventative maintenance to full replacements and emergency repairs, JIREH ROOFING keeps your commercial property secure.
+      </p>
+    </div>
+
+    <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+<section id="projects" class="py-24 bg-[#fafafa] overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 mb-16 font-sans">
+    <div class="max-w-2xl">
+      <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Field Gallery</div>
+      <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter mb-4 uppercase">Commercial Projects.</h2>
+      <p class="text-[#6b7280] text-sm md:text-base max-w-lg leading-relaxed">
+        On-site commercial metal installations, flat-roof membrane rollouts, multi-family complexes, and emergency repairs across Dallas and Fort Worth.
+      </p>
+    </div>
+  </div>
+  <div id="projects-strip" class="flex flex-col md:flex-row items-center gap-2 h-auto md:h-[500px] w-full max-w-[95%] mx-auto px-4"></div>
+</section>
+
+<!-- ═══════════════════════════ STATISTICS ═══════════════════════════ -->
+<section class="py-20 bg-[#111827] border-y border-white/5 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 items-center">
+      <div class="lg:col-span-1 lg:border-r border-white/10 lg:pr-8">
+        <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter">6</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Commercial Services</div>
+      </div>
+      <div class="lg:col-span-1 lg:border-r border-white/10 lg:pr-8">
+        <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter whitespace-nowrap">2 Offices</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Mansfield &amp; Hillsboro</div>
+      </div>
+      <div class="lg:col-span-1 lg:border-r border-white/10 lg:pr-8">
+        <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter whitespace-nowrap">DFW</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Serving All Metroplex</div>
+      </div>
+      <div class="lg:col-span-1">
+        <div class="h-1 w-12 bg-[#b45309] mb-4"></div>
+        <div class="flex gap-1 mb-2">
+          <svg class="w-4 h-4 fill-[#d97706] text-[#d97706]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-4 h-4 fill-[#d97706] text-[#d97706]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-4 h-4 fill-[#d97706] text-[#d97706]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-4 h-4 fill-[#d97706] text-[#d97706]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="w-4 h-4 fill-[#d97706] text-[#d97706]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <div class="text-5xl font-black text-white mb-2 tracking-tighter">$0</div>
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-white/70">Free Inspections</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ CONSULTATION & PROTECTION ═══════════════════════════ -->
+<section class="py-24 bg-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Commercial Property Care</div>
+      <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter uppercase leading-none">Get Your Free Consultation Today.</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <div data-reveal="scale" class="p-12 bg-[#fafafa] border border-[#e5e7eb] rounded-[20px] relative group hover:border-[#b45309] hover:bg-white hover:shadow-xl transition-all duration-500">
+        <div class="text-[10px] font-black uppercase tracking-[0.3em] text-[#b45309] mb-4">01 / Business Protection</div>
+        <h3 class="text-2xl font-black text-[#111827] uppercase tracking-tight mb-4">Don't Wait Until It's Too Late</h3>
+        <p class="text-base text-[#6b7280] font-medium mb-8 leading-relaxed">
+          Contact JIREH ROOFING today for a free consultation or quote on your commercial roofing needs. Our expert team is ready to provide top-notch service to ensure your business stays protected.
+        </p>
+        <div class="flex items-center gap-4">
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/two-roofers-on-metal-roof.jpg" alt="Commercial Metal Roof Crew"
+               class="w-12 h-12 rounded-full border border-slate-200 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" referrerpolicy="no-referrer" />
+          <div>
+            <div class="text-[#111827] font-bold uppercase tracking-widest text-[10px]">Arnoldo Escobar</div>
+            <div class="text-[#6b7280] text-[10px] uppercase tracking-widest">General Manager • JIREH ROOFING</div>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal="scale" style="--reveal-delay:.15s" class="p-12 bg-[#fafafa] border border-[#e5e7eb] rounded-[20px] relative group hover:border-[#b45309] hover:bg-white hover:shadow-xl transition-all duration-500">
+        <div class="text-[10px] font-black uppercase tracking-[0.3em] text-[#b45309] mb-4">02 / Claims &amp; Emergency Response</div>
+        <h3 class="text-2xl font-black text-[#111827] uppercase tracking-tight mb-4">Emergency Roofing &amp; Insurance Claims</h3>
+        <p class="text-base text-[#6b7280] font-medium mb-8 leading-relaxed">
+          From emergency roofing in severe weather to full-scale commercial roof replacements, our Insurance Claims Specialist and field crew handle inspections, documentation, and installation with precision.
+        </p>
+        <div class="flex items-center gap-4">
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/commercial-roof-rool-1.jpg" alt="Commercial Roof Membrane"
+               class="w-12 h-12 rounded-full border border-slate-200 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" referrerpolicy="no-referrer" />
+          <div>
+            <div class="text-[#111827] font-bold uppercase tracking-widest text-[10px]">DFW Commercial Team</div>
+            <div class="text-[#6b7280] text-[10px] uppercase tracking-widest">Mansfield &amp; Hillsboro, TX</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SERVICE AREAS ═══════════════════════════ -->
+<section id="areas" class="py-24 bg-[#fafafa] border-t border-[#e5e7eb]">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center font-sans">
+      <div>
+        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309] mb-4">Coverage</div>
+        <h2 class="text-4xl md:text-6xl font-black text-[#111827] tracking-tighter mb-8 uppercase leading-none">PROUDLY SERVING DFW <br /> <span class="text-slate-300">&amp; COMMERCIAL PROPERTIES</span></h2>
+        <p class="text-[#6b7280] text-lg leading-relaxed mb-8">With offices in Mansfield and Hillsboro, JIREH ROOFING delivers reliable commercial roof inspections, repairs, and installations across the Dallas–Fort Worth metroplex.</p>
+        <div id="areas-grid" class="grid grid-cols-2 gap-4"></div>
+      </div>
+      <div class="aspect-video bg-slate-100 rounded-3xl border border-[#e5e7eb] overflow-hidden relative group">
+        <img src="https://www.jirehroof.com/wp-content/uploads/2024/06/two-roofers-installing-metal-roof.jpg"
+             class="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000" alt="Two roofers installing commercial metal roof" referrerpolicy="no-referrer" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ MAP / HQ ═══════════════════════════ -->
+<section id="contact" class="bg-white border-t border-[#e5e7eb] overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-2">
+    <div class="p-12 md:p-24 flex flex-col justify-center space-y-12 bg-[#111827] relative">
+      <div class="space-y-4 relative z-10">
+        <div class="text-xs font-bold uppercase tracking-[0.3em] text-[#b45309]">Get In Touch</div>
+        <h2 class="text-4xl md:text-6xl font-black text-white tracking-tighter uppercase leading-none">
+          TEXAS OFFICES <br />
+          <span class="text-white/50">&amp; SERVICE AREA</span>
+        </h2>
+        <p class="text-white/70 text-lg max-w-md leading-relaxed">
+          We'd love to hear from you! Whether you have questions about our commercial roofing services or want to schedule a free consultation, our team is here to help.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
+        <div class="space-y-4">
+          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Mansfield Office</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">419 Hollyberry Dr.</div>
+            <div class="text-white/70">Mansfield, TX 76063</div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Hillsboro Office</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">502 Corsicana Hwy.</div>
+            <div class="text-white/70">Hillsboro, TX 76645</div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Direct Contact</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">(817) 779-1658</div>
+            <div class="text-white/70">jirehroofing@outlook.com</div>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div class="text-[10px] font-black uppercase tracking-widest text-white/50">Management &amp; Claims</div>
+          <div class="space-y-1">
+            <div class="text-white font-bold">Arnoldo Escobar</div>
+            <div class="text-white/70">General Manager • Insurance Claims Specialist</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-0 left-0 w-64 h-64 bg-[#b45309]/10 rounded-full blur-[100px] z-0"></div>
+    </div>
+
+    <div class="h-[400px] lg:h-auto min-h-[500px] relative opacity-90 hover:opacity-100 transition-opacity duration-1000">
+      <iframe
+        src="https://www.google.com/maps?q=419+Hollyberry+Dr,+Mansfield,+TX+76063&output=embed"
+        class="absolute inset-0 w-full h-full border-0"
+        allowfullscreen loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="JIREH ROOFING Mansfield TX office on Google Maps"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ CTA ═══════════════════════════ -->
+<section class="py-24 bg-white relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 text-center font-sans">
+    <div data-reveal="up" class="space-y-8">
+      <div class="text-xs font-black uppercase tracking-[0.5em] text-black/30">Free Inspection &amp; Consultation</div>
+      <h2 class="text-5xl md:text-8xl font-black text-[#111827] tracking-tighter leading-none uppercase">READY TO <br /> <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#111827] to-[#111827]/40 uppercase">PROTECT YOUR PROPERTY?</span></h2>
+      <p class="text-[#6b7280] text-lg max-w-xl mx-auto font-medium leading-relaxed">Don't wait any longer to protect your commercial property with a high-quality roof. Contact JIREH ROOFING today to request a free quote or schedule your FREE INSPECTION and CONSULTATION.</p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
+        <a href="#quote-form" class="proximity group px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309] text-white hover:bg-[#d97706]" style="--glow-color: rgba(219,119,6,.35);">
+          <span class="relative z-10 flex items-center gap-2">Schedule Free Consultation</span>
+          <span class="glow"></span>
+          <span class="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#d97706] to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700"></span>
+        </a>
+        <a href="tel:+18177791658" class="proximity px-8 py-4 font-bold uppercase tracking-[0.2em] text-xs rounded-sm bg-[#b45309]/5 text-[#b45309] border border-[#b45309]/20 hover:bg-[#b45309] hover:text-white">
+          <span class="relative z-10 flex items-center gap-2">Call (817) 779-1658</span>
+          <span class="glow"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="absolute top-0 right-0 w-64 h-64 bg-[#b45309]/5 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+  <div class="absolute bottom-0 left-0 w-96 h-96 bg-[#b45309]/5 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2 pointer-events-none"></div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer class="bg-white py-20 border-t border-[#e5e7eb]">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20 text-center md:text-left">
+      <div class="md:col-span-1 space-y-6">
+        <a href="/" class="flex items-center justify-center md:justify-start gap-3">
+          <img src="https://www.jirehroof.com/wp-content/uploads/2024/05/logo-2024-512.jpg"
+               alt="JIREH ROOFING"
+               class="w-8 h-8 object-cover rounded-sm border border-[#e5e7eb]"
+               referrerpolicy="no-referrer" />
+          <span class="font-bold text-[#111827] uppercase tracking-widest text-xs">JIREH ROOFING</span>
+        </a>
+        <p class="text-slate-500 text-xs leading-relaxed max-w-xs mx-auto md:mx-0">
+          Commercial &amp; Residential Roofing.<br />
+          Mansfield &amp; Hillsboro, TX<br />
+          Serving Dallas / Fort Worth.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Commercial Services</h4>
+        <ul class="space-y-4">
+          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Roof Inspection</a></li>
+          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Roof Repair &amp; Emergency</a></li>
+          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Installation &amp; Replacement</a></li>
+          <li><a href="#services" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Roof Maintenance</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-6">
+        <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Navigation</h4>
+        <ul class="space-y-4">
+          <li><a href="/" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Residential Roofing</a></li>
+          <li><a href="/commercial" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Commercial Roofing</a></li>
+          <li><a href="#projects" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Commercial Projects</a></li>
+          <li><a href="#quote-form" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Free Consultation</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-6">
+        <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">Connect</h4>
+        <ul class="space-y-4">
+          <li><a href="tel:+18177791658" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Call: (817) 779-1658</a></li>
+          <li><a href="mailto:jirehroofing@outlook.com" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">jirehroofing@outlook.com</a></li>
+          <li><a href="#contact" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Mansfield, TX</a></li>
+          <li><a href="#contact" class="text-slate-500 hover:text-[#b45309] transition-colors text-xs font-bold uppercase tracking-widest">Hillsboro, TX</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-[#e5e7eb] gap-4">
+      <div class="text-[8px] font-black uppercase tracking-[0.5em] text-slate-400">
+        © 2024 - 2026 JIREH ROOFING. All Rights Reserved.
+      </div>
+      <div class="flex gap-8 text-[8px] font-black uppercase tracking-[0.5em] text-slate-400">
+        <a href="/" class="hover:text-[#b45309]">Residential</a>
+        <a href="/commercial" class="hover:text-[#b45309]">Commercial</a>
+        <a href="#contact" class="hover:text-[#b45309]">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  const ICONS = {
+    search:   '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+    wrench:   '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+    layers:   '<polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>',
+    refresh:  '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+    shield:   '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
+    zap:      '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>',
+    mappin:   '<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>'
+  };
+
+  function svg(name, cls) {
+    return '<svg class="' + cls + '" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" ' +
+           'stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + '</svg>';
+  }
+
+  /* ─────────── Navbar scroll state ─────────── */
+  const navbar = document.getElementById('navbar');
+  const SCROLLED = ['bg-white/80', 'backdrop-blur-[20px]', 'border-b', 'border-[#e5e7eb]', 'py-4'];
+  function onScrollNav() {
+    if (window.scrollY > 50) {
+      navbar.classList.add.apply(navbar.classList, SCROLLED);
+      navbar.classList.remove('bg-transparent', 'py-8');
+    } else {
+      navbar.classList.remove.apply(navbar.classList, SCROLLED);
+      navbar.classList.add('bg-transparent', 'py-8');
+    }
+  }
+
+  /* ─────────── Mobile menu ─────────── */
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  const iconMenu = document.getElementById('icon-menu');
+  const iconClose = document.getElementById('icon-close');
+  let menuOpen = false;
+
+  function setMenu(open) {
+    menuOpen = open;
+    menu.style.height = open ? menu.scrollHeight + 'px' : '0';
+    menu.style.opacity = open ? '1' : '0';
+    iconMenu.classList.toggle('hidden', open);
+    iconClose.classList.toggle('hidden', !open);
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  toggle.addEventListener('click', function () { setMenu(!menuOpen); });
+  Array.prototype.forEach.call(document.querySelectorAll('.mobile-link'), function (link) {
+    link.addEventListener('click', function () { setMenu(false); });
+  });
+
+  /* ─────────── Hero parallax ─────────── */
+  const heroSection = document.getElementById('hero');
+  const heroImg = document.getElementById('hero-img');
+  const heroContent = document.getElementById('hero-content');
+  let ticking = false;
+
+  function parallax() {
+    const h = heroSection.offsetHeight || 1;
+    const p = Math.min(Math.max(window.scrollY / h, 0), 1);
+    heroImg.style.transform = 'translateY(' + (p * 20) + '%)';
+    heroContent.style.transform = 'translateY(' + (p * 30) + '%)';
+    heroContent.style.opacity = String(Math.max(1 - p / 0.5, 0));
+    ticking = false;
+  }
+
+  window.addEventListener('scroll', function () {
+    onScrollNav();
+    if (!ticking) { window.requestAnimationFrame(parallax); ticking = true; }
+  }, { passive: true });
+  onScrollNav();
+
+  /* ─────────── Particles ─────────── */
+  const particleHost = document.getElementById('particles');
+  for (let i = 0; i < 20; i++) {
+    const p = document.createElement('span');
+    p.className = 'particle';
+    p.style.left = (Math.random() * 100) + '%';
+    p.style.top = (Math.random() * 100) + '%';
+    p.style.animationDuration = (Math.random() * 20 + 20) + 's';
+    p.style.animationDelay = '-' + (Math.random() * 20) + 's';
+    particleHost.appendChild(p);
+  }
+
+  /* ─────────── Typewriter ─────────── */
+  const LOCATIONS = ['Dallas, TX', 'Fort Worth, TX', 'Mansfield, TX', 'Hillsboro, TX',
+                     'Arlington, TX', 'Grand Prairie, TX', 'Burleson, TX', 'DFW Metroplex'];
+  const typeEl = document.getElementById('typewriter');
+  let tIndex = 0, tText = '', deleting = false;
+
+  function type() {
+    const full = LOCATIONS[tIndex];
+    let delay;
+
+    if (!deleting) {
+      tText = full.substring(0, tText.length + 1);
+      delay = 100;
+      if (tText === full) { deleting = true; delay = 2000; }
+    } else {
+      tText = full.substring(0, tText.length - 1);
+      delay = 50;
+      if (tText === '') {
+        deleting = false;
+        tIndex = (tIndex + 1) % LOCATIONS.length;
+        delay = 500;
+      }
+    }
+    typeEl.textContent = tText;
+    setTimeout(type, delay);
+  }
+  type();
+
+  /* ─────────── Proximity glow ─────────── */
+  Array.prototype.forEach.call(document.querySelectorAll('.proximity'), function (el) {
+    el.addEventListener('mousemove', function (e) {
+      const r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  /* ─────────── Commercial Services grid ─────────── */
+  const COMMERCIAL_SERVICES = [
+    {
+      title: 'Roof Inspection',
+      description: 'Thorough commercial roof evaluations to identify leaks, storm damage, and wear before costly issues develop.',
+      icon: 'search',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/roofer-top-of-roof-550.jpg'
+    },
+    {
+      title: 'Roof Repair',
+      description: 'Fast, dependable commercial roof repairs that restore weatherproofing and keep your business operations running.',
+      icon: 'wrench',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/two-roofers-on-metal-roof.jpg'
+    },
+    {
+      title: 'Roof Installation',
+      description: 'Professional installation services ensuring long-lasting and reliable roofing systems for commercial buildings.',
+      icon: 'layers',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/commercial-roof-metal.jpg'
+    },
+    {
+      title: 'Roof Replacement',
+      description: 'Complete tear-off and replacement using durable commercial-grade metal and membrane roofing systems.',
+      icon: 'refresh',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/two-roofers-installing-metal-roof.jpg'
+    },
+    {
+      title: 'Roof Maintenance',
+      description: 'Comprehensive preventative maintenance plans designed to maximize roof lifespan and protect your investment.',
+      icon: 'shield',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/commercial-roof-rool-1.jpg'
+    },
+    {
+      title: 'Emergency Roofing',
+      description: 'Rapid-response emergency roofing services to secure your commercial property after storms or sudden leaks.',
+      icon: 'zap',
+      image: 'https://www.jirehroof.com/wp-content/uploads/2024/05/FacebookCover-1015.jpg'
+    }
+  ];
+
+  document.getElementById('services-grid').innerHTML = COMMERCIAL_SERVICES.map(function (s, i) {
+    return '' +
+    '<div data-reveal="up" style="--reveal-delay:' + (i * 0.1) + 's" class="group relative aspect-[4/5] rounded-[20px] overflow-hidden border border-[#e5e7eb] bg-white hover:border-[#b45309] hover:shadow-2xl hover:-translate-y-2 cursor-pointer transition-all duration-500">' +
+      '<div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">' +
+        '<div class="absolute inset-0 opacity-20" style="background-image:linear-gradient(to right,rgba(180,83,9,.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(180,83,9,.03) 1px,transparent 1px);background-size:30px 30px;"></div>' +
+        '<div class="shimmer-sweep absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-amber-500/5 to-transparent"></div>' +
+      '</div>' +
+      '<img src="' + s.image + '" alt="' + s.title + '" referrerpolicy="no-referrer" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />' +
+      '<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent z-10 opacity-75 group-hover:opacity-60 transition-opacity"></div>' +
+      '<div class="absolute inset-x-0 bottom-0 p-8 z-20">' +
+        '<div class="w-12 h-12 bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center rounded-xl mb-4 text-white group-hover:bg-[#b45309] transition-colors">' + svg(s.icon, 'w-6 h-6') + '</div>' +
+        '<h3 class="text-2xl font-bold text-white mb-2 tracking-tight uppercase">' + s.title + '</h3>' +
+        '<p class="text-white/85 text-sm leading-relaxed translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">' + s.description + '</p>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+
+  /* ─────────── Projects strip ─────────── */
+  const PROJECTS = [
+    { title: 'Emergency Cold-Climate Roofing', location: 'Dallas / Ft. Worth', image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/roofer-top-of-roof-550.jpg' },
+    { title: 'Commercial Metal Roof System',   location: 'Mansfield, TX',      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/commercial-roof-metal.jpg' },
+    { title: 'Metal Roof Installation',      location: 'Fort Worth, TX',     image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/two-roofers-installing-metal-roof.jpg' },
+    { title: 'Flat Roof Membrane Rollout',   location: 'Hillsboro, TX',      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/commercial-roof-rool-1.jpg' },
+    { title: 'Commercial Metal Inspection',  location: 'DFW Metroplex',      image: 'https://www.jirehroof.com/wp-content/uploads/2024/06/two-roofers-on-metal-roof.jpg' },
+    { title: 'Apartment Complex Roofing',    location: 'Dallas, TX',         image: 'https://www.jirehroof.com/wp-content/uploads/2024/05/FacebookCover-1015.jpg' }
+  ];
+
+  document.getElementById('projects-strip').innerHTML = PROJECTS.map(function (p, i) {
+    return '' +
+    '<div class="relative group flex-grow transition-all w-full md:w-40 rounded-2xl overflow-hidden h-64 md:h-[500px] duration-700 md:hover:w-[600px] cursor-pointer border border-[#e5e7eb]">' +
+      '<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10 opacity-80 md:opacity-60 group-hover:opacity-90 transition-opacity"></div>' +
+      '<img class="h-full w-full object-cover object-center grayscale group-hover:grayscale-0 transition-all duration-700" src="' + p.image + '" alt="' + p.title + '" referrerpolicy="no-referrer" />' +
+      '<div class="absolute inset-0 z-20 p-8 flex flex-col justify-end">' +
+        '<div class="translate-y-8 md:translate-y-12 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">' +
+          '<div class="text-[10px] font-black uppercase tracking-[0.4em] text-[#d97706] mb-2">' + p.location + '</div>' +
+          '<h3 class="text-2xl font-bold text-white tracking-tight uppercase">' + p.title + '</h3>' +
+        '</div>' +
+      '</div>' +
+      '<div class="absolute top-8 left-8 z-20 pointer-events-none">' +
+        '<span class="text-xs font-black text-white/30 group-hover:text-white/60 transition-colors uppercase tracking-widest">0' + (i + 1) + '</span>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+
+  /* ─────────── Service areas ─────────── */
+  const AREAS = ['Dallas, TX', 'Fort Worth, TX', 'Mansfield, TX', 'Hillsboro, TX', 'Arlington, TX', 'Grand Prairie, TX', 'Burleson, TX', 'Waxahachie, TX'];
+  document.getElementById('areas-grid').innerHTML = AREAS.map(function (a) {
+    return '<div class="flex items-center gap-2 text-[#111827] text-xs font-bold uppercase tracking-widest">' +
+             svg('mappin', 'w-3 h-3 text-[#b45309] flex-shrink-0') + a +
+           '</div>';
+  }).join('');
+
+  /* ─────────── Scroll reveal ─────────── */
+  const revealTargets = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+    Array.prototype.forEach.call(revealTargets, function (el) { io.observe(el); });
+  } else {
+    Array.prototype.forEach.call(revealTargets, function (el) { el.classList.add('is-visible'); });
+  }
+
+  /* ─────────── Lead form ─────────── */
+  const form = document.getElementById('lead-form');
+  const okBox = document.getElementById('form-success');
+  const errBox = document.getElementById('form-error');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById('f-name').value.trim();
+    const email = document.getElementById('f-email').value.trim();
+    const job = document.getElementById('f-job').value;
+    const loc = document.getElementById('f-loc').value;
+
+    okBox.classList.add('hidden');
+    errBox.classList.add('hidden');
+
+    if (!name || !email) {
+      errBox.textContent = '⚠ Name and Email are required.';
+      errBox.classList.remove('hidden');
+      return;
+    }
+
+    okBox.textContent = '✓ Consultation prepared for ' + name + ' (' + job + ' in ' + loc + '). Call (817) 779-1658 or email jirehroofing@outlook.com!';
+    okBox.classList.remove('hidden');
+    form.reset();
+  });
+
+})();
+</script>
+
+</body>
+</html>
